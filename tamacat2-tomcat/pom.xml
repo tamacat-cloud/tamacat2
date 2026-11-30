@@ -20,7 +20,7 @@
   </licenses>
 
   <properties>
-    <tomcat.version>9.0.123</tomcat.version>
+    <tomcat.version>9.0.124</tomcat.version>
   </properties>
 
   <dependencies>
